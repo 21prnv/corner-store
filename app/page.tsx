@@ -9,7 +9,8 @@ export default function HomePage() {
 
   return (
     <div>
-      <h1 className="mb-6 text-3xl font-bold">Shop Our Products</h1>
+      <h1 className="mb-1 text-3xl font-bold">Shop Our Products</h1>
+      <p className="mb-6 text-neutral-600">Handpicked goods, delivered to your door.</p>
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
         {products.map((product) => (
           <div
